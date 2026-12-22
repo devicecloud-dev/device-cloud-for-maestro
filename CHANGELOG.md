@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.7.4](https://github.com/devicecloud-dev/device-cloud-for-maestro/compare/v2.7.3...v2.7.4) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** bump vite override to &gt;=8.3.7 ([#93](https://github.com/devicecloud-dev/device-cloud-for-maestro/issues/93)) ([58f0686](https://github.com/devicecloud-dev/device-cloud-for-maestro/commit/58f0686dd86106324ff12fc5d92add86179c5ea2))
+
 ## [2.7.3](https://github.com/devicecloud-dev/device-cloud-for-maestro/compare/v2.7.2...v2.7.3) (2026-11-17)
 
 
